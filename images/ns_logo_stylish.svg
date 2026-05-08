@@ -1,0 +1,31 @@
+<svg width="100%" viewBox="0 0 690 290" role="img" xmlns="http://www.w3.org/2000/svg" style="">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Naddiya Sheraz Logo</title>
+  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Stylish NS logo for Naddiya Sheraz</desc>
+
+  <defs>
+    
+  </defs>
+
+  <rect width="680" height="280" style="fill:rgb(13, 13, 13);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Outer thin ring -->
+  <circle cx="340" cy="118" r="78" stroke-width="1" style="fill:none;stroke:rgb(167, 139, 250);color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.2;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <!-- Inner ring -->
+  <circle cx="340" cy="118" r="68" stroke-width="2" style="fill:none;stroke:rgb(167, 139, 250);color:rgb(255, 255, 255);stroke-width:2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Stylish N -->
+  <text x="310" y="148" style="font-family: 'Palatino Linotype', Palatino, serif; font-size: 64px; font-weight: 900; font-style: italic; letter-spacing: -2px;;fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Palatino Linotype&quot;, Palatino, serif;font-size:64px;font-weight:900;font-style:italic;text-anchor:start;dominant-baseline:auto">N</text>
+
+  <!-- Accent slash between N and S -->
+  <rect x="338" y="88" width="4" height="62" rx="2" transform="rotate(15 340 118)" style="fill:rgb(167, 139, 250);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Stylish S -->
+  <text x="350" y="148" style="font-family: 'Palatino Linotype', Palatino, serif; font-size: 64px; font-weight: 900; font-style: italic; letter-spacing: -2px;;fill:rgb(167, 139, 250);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Palatino Linotype&quot;, Palatino, serif;font-size:64px;font-weight:900;font-style:italic;text-anchor:start;dominant-baseline:auto">S</text>
+
+  <!-- Name -->
+  <text x="340" y="222" text-anchor="middle" style="font-family: Georgia, serif; font-size: 21px; font-weight: 600; letter-spacing: 3px;;fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:21px;font-weight:600;text-anchor:middle;dominant-baseline:auto">Naddiya <tspan style="fill:rgb(167, 139, 250);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:21px;font-weight:600;text-anchor:middle;dominant-baseline:auto">Sheraz</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="340" y="248" text-anchor="middle" style="font-family: 'Courier New', monospace; font-size: 11px; letter-spacing: 5px;;fill:rgb(102, 102, 128);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:11px;font-weight:400;text-anchor:middle;dominant-baseline:auto">WEB DEVELOPER</text>
+
+</svg>

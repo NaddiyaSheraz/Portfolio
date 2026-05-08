@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Navbar</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Sekuya&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar start -->
+    <nav class="container-fluid navbar navbar-expand-lg navbar-dark ">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="#home">
+                <img src="images/logoU.svg" alt="NaddiyaSherazz Logo">
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link " href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar end -->
+
+    <!-- hero Section start -->
+    <div class="container hero">
+
+        <div class=" content">
+            <div class="badge">Web Developer</div>
+            <h1>Hi, I'm<br><span>Naddiya</span><br>Sheraz</h1>
+            <p class="desc">
+                Frontend Developer | Instructor | Open-Source Contributor
+            </p>
+
+            <div class="btns">
+                <button class="btn-primary">View Projects</button>
+                <button class="btn-outline">Contact Me</button>
+            </div>
+        </div>
+
+
+        <div class="img-area">
+
+            <svg class="blob" viewBox="0 0 320 360">
+                <path
+                    d="M260,30 Q320,80 300,160 Q280,240 220,290 Q160,340 100,300 Q40,260 20,180 Q0,100 60,50 Q120,0 200,10 Z"
+                    fill="rgba(245,39,238,0.08)" />
+            </svg>
+
+
+            <div class="img-area">
+
+                <div class="img-outline"></div>
+
+                <svg class="blob" viewBox="0 0 320 360">
+                    <path
+                        d="M260,30 Q320,80 300,160 Q280,240 220,290 Q160,340 100,300 Q40,260 20,180 Q0,100 60,50 Q120,0 200,10 Z"
+                        fill="rgba(245,39,238,0.07)" />
+                </svg>
+
+                <div class="img-frame ">
+                    <img src="images/naddiya.png" alt="Naddiya">
+                </div>
+                <div class="exp-badge">
+                    <div class="num">1+</div>
+                    <div class="label">Years Exp.</div>
+                </div>
+
+                <div class="ns-badge">NS</div>
+
+            </div>
+        </div>
+    </div>
+    <!-- hero section end -->
+
+    <!-- about section start -->
+    <section class="about" id="About">
+        <div class="about-grid">
+            <div class="about-img-wrap">
+
+                <div class="stack-header" style="font-size: 1em;">Tech Stack</div>
+
+                <div class="tech-grid">
+
+                    <!-- Frontend -->
+                    <div class="cat-label">Frontend</div>
+
+                    <div class="tech-card"
+                        style="--accent:#e34f26;--shadow:rgba(227,79,38,0.2);--glow:rgba(227,79,38,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                            alt="HTML5" />
+                        <div class="tech-name">HTML5</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#1572b6;--shadow:rgba(21,114,182,0.2);--glow:rgba(21,114,182,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                            alt="CSS3" />
+                        <div class="tech-name">CSS3</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#f7df1e;--shadow:rgba(247,223,30,0.2);--glow:rgba(247,223,30,0.08)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                            alt="JavaScript" />
+                        <div class="tech-name">JavaScript</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#007acc;--shadow:rgba(0,122,204,0.2);--glow:rgba(0,122,204,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+                            alt="TypeScript" />
+                        <div class="tech-name">TypeScript</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#61dafb;--shadow:rgba(97,218,251,0.2);--glow:rgba(97,218,251,0.08)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+                            alt="React" />
+                        <div class="tech-name">React</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#8511fa;--shadow:rgba(133,17,250,0.2);--glow:rgba(133,17,250,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+                            alt="Bootstrap" />
+                        <div class="tech-name">Bootstrap</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#646cff;--shadow:rgba(100,108,255,0.2);--glow:rgba(100,108,255,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg"
+                            alt="Vite" />
+                        <div class="tech-name">Vite</div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="cat-label">Backend</div>
+
+                    <div class="tech-card"
+                        style="--accent:#6da55f;--shadow:rgba(109,165,95,0.2);--glow:rgba(109,165,95,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                            alt="Node.js" />
+                        <div class="tech-name">Node.js</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#61dafb;--shadow:rgba(97,218,251,0.15);--glow:rgba(97,218,251,0.08)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
+                            alt="Express" style="filter:invert(1) drop-shadow(0 0 6px #61dafb)" />
+                        <div class="tech-name">Express</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#e0234e;--shadow:rgba(224,35,78,0.2);--glow:rgba(224,35,78,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg"
+                            alt="NestJS" />
+                        <div class="tech-name">NestJS</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#039be5;--shadow:rgba(3,155,229,0.2);--glow:rgba(3,155,229,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"
+                            alt="Firebase" />
+                        <div class="tech-name">Firebase</div>
+                    </div>
+
+                    <div class="tech-card"
+                        style="--accent:#4ea94b;--shadow:rgba(78,169,75,0.2);--glow:rgba(78,169,75,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+                            alt="MongoDB" />
+                        <div class="tech-name">MongoDB</div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="cat-label">Tools & Deployment</div>
+
+                    <div class="tech-card"
+                        style="--accent:#00c7b7;--shadow:rgba(0,199,183,0.2);--glow:rgba(0,199,183,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg"
+                            alt="Netlify" />
+                        <div class="tech-name">Netlify</div>
+                    </div>
+
+                    <!-- <div class="tech-card"
+                        style="--accent:#ffffff;--shadow:rgba(255,255,255,0.1);--glow:rgba(255,255,255,0.05)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg"
+                            alt="Vercel" style="filter:invert(1) drop-shadow(0 0 6px #fff)" />
+                        <div class="tech-name">Vercel</div>
+                    </div> -->
+
+                    <div class="tech-card"
+                        style="--accent:#ff6c37;--shadow:rgba(255,108,55,0.2);--glow:rgba(255,108,55,0.1)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
+                            alt="Postman" />
+                        <div class="tech-name">Postman</div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right: Content -->
+            <div class="about-content">
+                <div class="section-tag" style="font-size: 1em;">About Me</div>
+
+                <h2 class="about-heading h2_head">
+                    Crafting Digital<br>Experiences with <span>Passion</span>
+                </h2>
+
+                <p class="about-desc">
+                    Hi! I'm <strong style="color:#fff;font-weight:500;">Naddiya Sheraz</strong>, a web developer
+                    passionate about building clean, fast, and visually engaging websites. I love turning ideas into
+                    pixel-perfect interfaces that feel as good as they look — combining strong technical skills with an
+                    eye for design.
+                </p>
+
+                <div class="skills-label">What I do</div>
+                <div class="skills-list">
+                    <span class="skill-pill"><span class="dot"></span>Frontend Development</span>
+                    <span class="skill-pill"><span class="dot"></span>UI / UX Design</span>
+                    <span class="skill-pill"><span class="dot"></span>Responsive Design</span>
+                    <span class="skill-pill"><span class="dot"></span>HTML / CSS / JS</span>
+                    <span class="skill-pill"><span class="dot"></span>React</span>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-num">10+</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">1+</div>
+                        <div class="stat-label">Years Exp.</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num">100%</div>
+                        <div class="stat-label">Dedication</div>
+                    </div>
+                </div>
+
+                <a href="cv.pdf" class="about-btn" download>
+                    Download CV
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                        <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+
+        </div>
+    </section>
+    <!-- about section end-->
+
+    <!-- project sec Start -->
+    <section id="projects">
+        <div class="projects-header">
+            <div class="section-tag">My Work</div>
+            <h2 class="section-heading">Featured <span>Projects</span></h2>
+            <p class="section-sub">A collection of things I've built — from real-world apps to learning experiments.
+                Each one taught me something new.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+            <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+            <button class="filter-btn" onclick="filterProjects('frontend', this)">Frontend</button>
+            <button class="filter-btn" onclick="filterProjects('fullstack', this)">Full Stack</button>
+            <button class="filter-btn" onclick="filterProjects('react', this)">React</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsGrid">
+
+            <!-- Project 1 -->
+            <div class="project-card" data-cat="react frontend">
+                <div class="project-thumb thumb-a">
+                    <div class="thumb-icon">🛒</div>
+                    <span class="tag-badge">React</span>
+                    <div class="overlay">
+                        <a href="#" class="overlay-btn">🔗 Live</a>
+                        <a href="#" class="overlay-btn secondary">⌥ GitHub</a>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-title">E-Commerce Store</div>
+                    <p class="project-desc">A fully responsive shopping app with cart management, product filtering, and
+                        a clean modern UI built with React and Context API.</p>
+                    <div class="project-stack">
+                        <span class="stack-pill">React</span>
+                        <span class="stack-pill">CSS3</span>
+                        <span class="stack-pill">Context API</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card" data-cat="fullstack">
+                <div class="project-thumb thumb-b">
+                    <div class="thumb-icon">📝</div>
+                    <span class="tag-badge">Full Stack</span>
+                    <div class="overlay">
+                        <a href="#" class="overlay-btn">🔗 Live</a>
+                        <a href="#" class="overlay-btn secondary">⌥ GitHub</a>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-title">Task Manager App</div>
+                    <p class="project-desc">A MERN stack task management app with user authentication, CRUD operations,
+                        and real-time updates using MongoDB and Express.</p>
+                    <div class="project-stack">
+                        <span class="stack-pill">MongoDB</span>
+                        <span class="stack-pill">Express</span>
+                        <span class="stack-pill">React</span>
+                        <span class="stack-pill">Node.js</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card" data-cat="frontend">
+                <div class="project-thumb thumb-c">
+                    <div class="thumb-icon">🌦️</div>
+                    <span class="tag-badge">Frontend</span>
+                    <div class="overlay">
+                        <a href="#" class="overlay-btn">🔗 Live</a>
+                        <a href="#" class="overlay-btn secondary">⌥ GitHub</a>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-title">Weather Dashboard</div>
+                    <p class="project-desc">A weather app that fetches real-time data from OpenWeatherMap API, showing
+                        forecasts with animated icons and location search.</p>
+                    <div class="project-stack">
+                        <span class="stack-pill">JavaScript</span>
+                        <span class="stack-pill">API</span>
+                        <span class="stack-pill">CSS3</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card" data-cat="fullstack">
+                <div class="project-thumb thumb-d">
+                    <div class="thumb-icon">💬</div>
+                    <span class="tag-badge">Full Stack</span>
+                    <div class="overlay">
+                        <a href="#" class="overlay-btn">🔗 Live</a>
+                        <a href="#" class="overlay-btn secondary">⌥ GitHub</a>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-title">Chat Application</div>
+                    <p class="project-desc">Real-time chat app built with Socket.io and Node.js. Features rooms, online
+                        status indicators, and message history stored in MongoDB.</p>
+                    <div class="project-stack">
+                        <span class="stack-pill">Socket.io</span>
+                        <span class="stack-pill">Node.js</span>
+                        <span class="stack-pill">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card" data-cat="react frontend">
+                <div class="project-thumb thumb-e">
+                    <div class="thumb-icon">📊</div>
+                    <span class="tag-badge">React</span>
+                    <div class="overlay">
+                        <a href="#" class="overlay-btn">🔗 Live</a>
+                        <a href="#" class="overlay-btn secondary">⌥ GitHub</a>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-title">Admin Dashboard</div>
+                    <p class="project-desc">A data-rich admin panel with charts, tables, and KPI cards. Built with React
+                        and styled with a dark theme design system.</p>
+                    <div class="project-stack">
+                        <span class="stack-pill">React</span>
+                        <span class="stack-pill">TypeScript</span>
+                        <span class="stack-pill">Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card" data-cat="fullstack">
+                <div class="project-thumb thumb-f">
+                    <div class="thumb-icon">🎓</div>
+                    <span class="tag-badge">Full Stack</span>
+                    <div class="overlay">
+                        <a href="#" class="overlay-btn">🔗 Live</a>
+                        <a href="#" class="overlay-btn secondary">⌥ GitHub</a>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-title">Student Portal</div>
+                    <p class="project-desc">A course management system for students — with enrollment, progress
+                        tracking, and role-based access. Built during my Saylani training.</p>
+                    <div class="project-stack">
+                        <span class="stack-pill">NestJS</span>
+                        <span class="stack-pill">MongoDB</span>
+                        <span class="stack-pill">React</span>
+                        <span class="stack-pill">Firebase</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- project sec end -->
+
+    <!-- skill section start -->
+    <section id="skills">
+        <div class="skills-wrap">
+
+            <!-- Header -->
+            <div class="section-tag">My Skills</div>
+            <h2 class="section-heading">What I <span>Bring</span> to the Table</h2>
+            <p class="section-sub">A blend of frontend polish, backend logic, and a passion for clean code — built
+                through real projects and Saylani MERN training.</p>
+
+            <!-- Main 2-col grid -->
+            <div class="skills-grid">
+
+                <!-- Left: Skill bars -->
+                <div>
+                    <div class="bars-title">Proficiency Levels</div>
+
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-top">
+                            <span class="skill-bar-name">HTML & CSS</span>
+                            <span class="skill-bar-pct">92%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-width="92"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-top">
+                            <span class="skill-bar-name">JavaScript</span>
+                            <span class="skill-bar-pct">80%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-width="80"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-top">
+                            <span class="skill-bar-name">React.js</span>
+                            <span class="skill-bar-pct">75%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-width="75"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-top">
+                            <span class="skill-bar-name">Node.js & Express</span>
+                            <span class="skill-bar-pct">68%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-width="68"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-top">
+                            <span class="skill-bar-name">MongoDB</span>
+                            <span class="skill-bar-pct">65%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-width="65"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-top">
+                            <span class="skill-bar-name">TypeScript</span>
+                            <span class="skill-bar-pct">55%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-width="55"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-bar-item">
+                        <div class="skill-bar-top">
+                            <span class="skill-bar-name">UI / UX Design</span>
+                            <span class="skill-bar-pct">70%</span>
+                        </div>
+                        <div class="bar-track">
+                            <div class="bar-fill" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Category cards -->
+                <div>
+                    <div class="categories-title">Skill Categories</div>
+                    <div class="cat-cards">
+
+                        <div class="cat-card" style="--accent:#61dafb; --icon-bg:rgba(97,218,251,0.1)">
+                            <div class="cat-card-top">
+                                <div class="cat-icon">⚛️</div>
+                                <div class="cat-name">Frontend Development</div>
+                            </div>
+                            <div class="cat-pills">
+                                <span class="cat-pill">HTML5</span>
+                                <span class="cat-pill">CSS3</span>
+                                <span class="cat-pill">JavaScript</span>
+                                <span class="cat-pill">TypeScript</span>
+                                <span class="cat-pill">React</span>
+                                <span class="cat-pill">Bootstrap</span>
+                                <span class="cat-pill">Responsive Design</span>
+                            </div>
+                        </div>
+
+                        <div class="cat-card" style="--accent:#6da55f; --icon-bg:rgba(109,165,95,0.1)">
+                            <div class="cat-card-top">
+                                <div class="cat-icon">
+                                    
+                                </div>
+                                <div class="cat-name">Backend Development</div>
+                            </div>
+                            <div class="cat-pills">
+                                <span class="cat-pill">Node.js</span>
+                                <span class="cat-pill">Express.js</span>
+                                <span class="cat-pill">NestJS</span>
+                                <span class="cat-pill">REST APIs</span>
+                                <span class="cat-pill">Firebase</span>
+                                <span class="cat-pill">MongoDB</span>
+                            </div>
+                        </div>
+
+                        <div class="cat-card" style="--accent:#f527ee; --icon-bg:rgba(245,39,238,0.1)">
+                            <div class="cat-card-top">
+                                <div class="cat-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                                <div class="cat-name">Design & Tools</div>
+                            </div>
+                            <div class="cat-pills">
+                                <span class="cat-pill">Figma</span>
+                                <span class="cat-pill">UI / UX</span>
+                                <span class="cat-pill">Postman</span>
+                                <span class="cat-pill">Netlify</span>
+                                <span class="cat-pill">Vite</span>
+                                <span class="cat-pill">Git</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom row: Tools + Soft Skills -->
+            <div class="skills-bottom">
+
+                <!-- Tools I use -->
+                <div class="bottom-card">
+                    <div class="bottom-card-title"><span>🧰</span> Tools & Environment</div>
+                    <div class="tools-grid">
+                        <div class="tool-chip"><span class="tool-dot"></span>VS Code</div>
+                        <div class="tool-chip"><span class="tool-dot"></span>Git & GitHub</div>
+                        <div class="tool-chip"><span class="tool-dot"></span>Postman</div>
+                        <div class="tool-chip"><span class="tool-dot"></span>Figma</div>
+                        <div class="tool-chip"><span class="tool-dot"></span>Netlify</div>
+                        <div class="tool-chip"><span class="tool-dot"></span>npm / Vite</div>
+                        <div class="tool-chip"><span class="tool-dot"></span>Chrome DevTools</div>
+                        <div class="tool-chip"><span class="tool-dot"></span>MongoDB Compass</div>
+                    </div>
+                </div>
+
+                <!-- Soft skills -->
+                <div class="bottom-card">
+                    <div class="bottom-card-title"><span>🌟</span> Soft Skills</div>
+                    <div class="soft-list">
+                        <div class="soft-item">
+                            <div class="soft-icon">🎓</div>
+                            <div class="soft-text"><strong>Teaching & Mentoring</strong>Instructor experience at Saylani
+                            </div>
+                        </div>
+                        <div class="soft-item">
+                            <div class="soft-icon">🤝</div>
+                            <div class="soft-text"><strong>Team Collaboration</strong>Works well in Agile teams</div>
+                        </div>
+                        <div class="soft-item">
+                            <div class="soft-icon">🚀</div>
+                            <div class="soft-text"><strong>Fast Learner</strong>Adapts quickly to new tech</div>
+                        </div>
+                        <div class="soft-item">
+                            <div class="soft-icon">💬</div>
+                            <div class="soft-text"><strong>Communication</strong>Explains code clearly</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
+    <!-- skill secton end -->
+
+    <script>
+        // Animate bars when section scrolls into view
+        const fills = document.querySelectorAll('.bar-fill');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    fills.forEach(f => {
+                        f.style.width = f.dataset.width + '%';
+                    });
+                    observer.disconnect();
+                }
+            });
+        }, { threshold: 0.2 });
+        observer.observe(document.getElementById('skills'));
+    </script>
+
+    <!-- contact section start -->
+    <section id="contact">
+        <div class="contact-inner">
+
+            <!-- Left: Info -->
+            <div class="contact-info">
+                <div class="section-tag">Get In Touch</div>
+                <h2 class="section-heading">Let's <span>Work</span><br>Together</h2>
+                <p>Whether you have a project in mind, want to collaborate, or just want to say hi — my inbox is always
+                    open. I'll get back to you as soon as possible!</p>
+
+                <div class="contact-cards">
+                    <a href="mailto:naddiya@email.com" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope" style="color: white;"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <div class="label">Email</div>
+                            <div class="value">naddiyasheraz18@gmail.com</div>
+                        </div>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin-in" style="color: white;"></i>
+                        </div>
+
+                        <div class="contact-card-text">
+                            <div class="label">LinkedIn</div>
+                            <div class="value">linkedin.com/in/naddiyasheraz</div>
+                        </div>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github" style="color: white;"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <div class="label">GitHub</div>
+                            <div class="value">github.com/naddiyasheraz</div>
+                        </div>
+                    </a>
+                    <div class="contact-card" style="cursor:default">
+                        <div class="contact-icon">
+                            <i class="fas fa-location-dot" style="color: white;"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <div class="label">Location</div>
+                            <div class="value">Karachi, Pakistan</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-row">
+                    <a href="#" class="social-btn" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="#" class="social-btn" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                    <a href="#" class="social-btn" title="Twitter/X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" class="social-btn" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right: Form -->
+            <div class="contact-form-wrap">
+                <div class="form-title">Send a Message ✉️</div>
+                <div class="form-sub">Fill out the form and I'll respond within 24 hours.</div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" id="fname" placeholder="Ahmed">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" id="lname" placeholder="Khan">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="ahmed@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Subject</label>
+                    <select id="subject">
+                        <option value="" disabled selected>Select a topic...</option>
+                        <option>Project Collaboration</option>
+                        <option>Freelance Work</option>
+                        <option>Job Opportunity</option>
+                        <option>Just Saying Hi 👋</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea id="message" placeholder="Hi Naddiya, I'd love to work with you on..."></textarea>
+                </div>
+
+                <button class="submit-btn" onclick="handleSubmit()">
+                    Send Message
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13" />
+                        <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                    </svg>
+                </button>
+
+                <div class="toast-msg" id="toastMsg">
+                    ✅ Message sent! I'll get back to you soon.
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- contact section end -->
+
+
+    <!-- Footer start-->
+    <footer>
+        <p>Designed & Built with by <span>Naddiya Sheraz</span> · Frontend Developer </p>
+    </footer>
+    <!-- footer end -->
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Your whole website code -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+        emailjs.init("YOUR_PUBLIC_KEY");
+
+        function handleSubmit() {
+            emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+                first_name: document.getElementById("fname").value,
+                last_name: document.getElementById("lname").value,
+                email: document.getElementById("email").value,
+                subject: document.getElementById("subject").value,
+                message: document.getElementById("message").value
+            }).then(() => {
+                document.getElementById("toastMsg").style.display = "block";
+            });
+        }
+    </script>
+    
+
+</body>
+
+</html>
+</body>
+
+</html>

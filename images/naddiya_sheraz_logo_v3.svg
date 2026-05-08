@@ -1,0 +1,29 @@
+<svg width="100%" viewBox="0 0 690 290" role="img" xmlns="http://www.w3.org/2000/svg" style="">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Naddiya Sheraz Logo</title>
+  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Attractive simple logo for Naddiya Sheraz web developer</desc>
+
+  <defs>
+    
+  <mask id="imagine-text-gaps-6pqv71" maskUnits="userSpaceOnUse"><rect x="0" y="0" width="690" height="290" fill="white"/><rect x="234.0625" y="34.66666793823242" width="173.625" height="231.33334350585938" fill="black" rx="2"/><rect x="174.6510467529297" y="74.66667175292969" width="330.69793701171875" height="70" fill="black" rx="2"/><rect x="195.89584350585938" y="144.6666717529297" width="288.2083435058594" height="70" fill="black" rx="2"/><rect x="254.08856201171875" y="228.6666717529297" width="171.8229217529297" height="16.666666984558105" fill="black" rx="2"/></mask></defs>
+
+  <rect width="680" height="280" style="fill:rgb(13, 13, 13);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Big decorative N initial background -->
+  <text x="320" y="220" text-anchor="middle" style="font-family: Georgia, serif; font-size: 200px; font-weight: 900; fill: #7c3aed; opacity: 0.06; letter-spacing: -4px;;fill:rgb(124, 58, 237);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.06;font-family:Georgia, serif;font-size:200px;font-weight:900;text-anchor:middle;dominant-baseline:auto">N</text>
+
+  <!-- Main Name -->
+  <text x="340" y="130" text-anchor="middle" style="font-family: Georgia, serif; font-size: 58px; font-weight: 700; letter-spacing: 3px;;fill:rgb(255, 255, 255);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:58px;font-weight:700;text-anchor:middle;dominant-baseline:auto">NADDIYA</text>
+
+  <!-- Accent dot -->
+  <circle cx="340" cy="155" r="4" style="fill:rgb(167, 139, 250);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Last name with color -->
+  <text x="340" y="200" text-anchor="middle" style="font-family: Georgia, serif; font-size: 58px; font-weight: 300; letter-spacing: 8px;;fill:rgb(167, 139, 250);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:58px;font-weight:300;text-anchor:middle;dominant-baseline:auto">SHERAZ</text>
+
+  <!-- Thin line under -->
+  <line x1="200" y1="218" x2="480" y2="218" stroke-width="0.8" mask="url(#imagine-text-gaps-6pqv71)" style="fill:rgb(0, 0, 0);stroke:rgb(42, 42, 58);color:rgb(255, 255, 255);stroke-width:0.8px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <!-- Subtitle -->
+  <text x="340" y="240" text-anchor="middle" style="font-family: 'Courier New', monospace; font-size: 11px; letter-spacing: 6px;;fill:rgb(102, 102, 128);stroke:none;color:rgb(255, 255, 255);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Courier New&quot;, monospace;font-size:11px;font-weight:400;text-anchor:middle;dominant-baseline:auto">WEB DEVELOPER</text>
+
+</svg>
